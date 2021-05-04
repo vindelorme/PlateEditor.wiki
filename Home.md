@@ -10,4 +10,31 @@ The source code is divided into four independent packages:
 - analyzer.min.js regroups the classes needed for data aggregation (including the Z-score calculation);
 - shared.min.js regroups the classes needed for the user interface, as well as file parsing, mapping and plate pairing;
 - ui.min.js regroups the classes needed for the user interface.
-All classes and functions were written as independent JS files, organized in four folders named after the package to which they belonged (editor, analyzer, shared, ui). The packages were built by merging together all files from a single folder and minifying the resulting file, using [Gulp](https://gulpjs.com/). The cascade style sheet (CSS) files used by the web application were written and packaged the same way, merged and minified using [Gulp](https://gulpjs.com/). Each JS package file has an associated CSS package file (editor-styles.css; analyzer-styles.css, and shared-styles.css and ui-styles.css). To simplify the development and bug-tracking process, source maps were also generated with [Gulp](https://gulpjs.com/).
+All classes and functions were written as independent JS files, organized in four folders named after the package to which they belonged (editor, analyzer, shared, ui). The packages were built by merging together all files from a single folder and minifying the resulting file, using [Gulp](https://gulpjs.com/). The cascade style sheet (CSS) files used by the web application were written and packaged the same way, merged and minified using [Gulp](https://gulpjs.com/). Each JS package file has an associated CSS package file (editor-styles.css, analyzer-styles.css, shared-styles.css and ui-styles.css). To simplify the development and bug-tracking process, source maps were also generated with [Gulp](https://gulpjs.com/). See the gulpfile.js file for details.
+
+## Editor package (editor.min.js)
+- Contents:
+editor-css: css files for _PlateEditor_
+editor-objects: classes for the plate layout editor
+- Main article: [Editor]
+
+
+## Analyzer package (analyzer.min.js)
+- Contents:
+analyzer-css: css files for the analysis tools
+analyzer-objects: classes for the analysis tools
+- Main article: [Analyzer]
+
+## Shared package (shared.min.js)
+- Contents:
+shared-css: css files for the elements that can be shared between editor, analyzer and other applications
+shared-forms: forms that can be shared between different applications
+shared-objects: classes for shared elements
+shared-tools: shared functions, useful shortcuts or others
+- Main article: [Shared]
+
+## UI package (ui.min.js)
+- Contents:
+ui-css: css files for the user interface elements
+ui-objects: classes for the user interface elements
+- Main article: [UI]
