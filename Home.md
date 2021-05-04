@@ -16,14 +16,14 @@ All classes and functions were written as independent JS files, organized in fou
 - Contents:
 editor-css: css files for _PlateEditor_
 editor-objects: classes for the plate layout editor
-- Main article: [Editor]
+- Main article: [[Editor package|Editor]]
 
 
 ## Analyzer package (analyzer.min.js)
 - Contents:
 analyzer-css: css files for the analysis tools
 analyzer-objects: classes for the analysis tools
-- Main article: [Analyzer]
+- Main article: [[Analyzer package|Analyzer]]
 
 ## Shared package (shared.min.js)
 - Contents:
@@ -31,10 +31,10 @@ shared-css: css files for the elements that can be shared between editor, analyz
 shared-forms: forms that can be shared between different applications
 shared-objects: classes for shared elements
 shared-tools: shared functions, useful shortcuts or others
-- Main article: [Shared]
+- Main article: [[Shared package|Shared]]
 
 ## UI package (ui.min.js)
 - Contents:
 ui-css: css files for the user interface elements
 ui-objects: classes for the user interface elements
-- Main article: [UI]
+- Main article: [[UI package|UI]]
