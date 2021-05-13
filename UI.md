@@ -5,7 +5,7 @@ This package includes classes and styling for the user interface, including cont
 
 **Contents**
 - Form.js
-- LinkCtrl.js and child LinkCtrl objects
+- LinkCtrl.js and child LinkCtrl classes
 - RespTable.js
 - TabControl.js
 - TabPanel.js
