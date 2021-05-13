@@ -23,7 +23,7 @@ On page loading, _Editor_ is initialized by the init() method and three DOM elem
 The _Editor_ class holds the _Area_ and _Result_ objects created in its _Tables_ object property. The areas are handled directly, but the results are managed by an instance of the _ResultManager_ class, initialized as the _ResultManager_ property of the _Editor_ class.
 The _EditorConsole_ class is used to display feedback messages to the user and an instance of it is attached to the _Editor_ class as its _Console_ property.
 See below figure for a complete layout of how the elements of the Editor package interacts each others:
-
+![Editor Structure](https://user-images.githubusercontent.com/43699138/118064966-0b11f980-b3d7-11eb-825a-1212afb8b398.jpg)
 
 **Additional information**
 A plate layout is designed as a Plate object containing an array of Layer objects (Layers), themselves containing an array of Well objects (Wells).
