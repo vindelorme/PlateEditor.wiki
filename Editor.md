@@ -19,8 +19,9 @@ This package includes the classes necessary for the plate layout editor, includi
 
 **Editor.js**
 
-The Editor class is the entry point between the user interface and the classes used downstream by _PlateEditor_. It has no constructor and is used only through its static methods, which allows other classes to refer to it without having to pass it as a reference. On page loading, Editor is initialized by the init() method and three DOM elements with IDs Editor_Popup, Editor_Menu, Editor_Main are required for successful initialization.
-The Editor class holds the Area and Result objects in its Tables array. The areas are handled directly, but the results are managed by an instance of the ResultManager class, initialized as the ResultManager property of the Editor class. The EditorConsole class is used to display feedback messages to the user and an instance of it is attached to the Editor class as its Console property.
+The _Editor_ class is the entry point between the user interface and the classes used downstream by _PlateEditor_. It has no constructor and is used only through its static methods, which allows other classes to refer to it without having to pass it as a reference. On page loading, _Editor_ is initialized by the init() method and three DOM elements with IDs "Editor_Popup", "Editor_Menu", "Editor_Main" are required for successful initialization.
+The _Editor_ class holds the _Area_ and _Result_ objects created in its _Tables_ object property. The areas are handled directly, but the results are managed by an instance of the _ResultManager_ class, initialized as the _ResultManager_ property of the _Editor_ class. The _EditorConsole_ class is used to display feedback messages to the user and an instance of it is attached to the _Editor_ class as its _Console_ property. See below figure for a complete layout of how the elements of the Editor package interacts each others:
+
 
 
 **Layout structure**
