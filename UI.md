@@ -21,12 +21,13 @@ The class keeps track of the number of forms opened and closed and ajust the app
 _LinkCtrl.js_
 
 All HTML inputs have a related _LinkCtrl_ class that allow manipulation of the input on the page using the same set of methods, notably setValue() and getValue().
-A LinkCtrl essentially wraps the input with a legend or a span using a common styling defined in the LinkCtrl.css file, making all of them consistents, in particular the hovering and clicking effects.
+A LinkCtrl essentially wraps the input with a legend or a span using a common styling defined in the LinkCtrl.css file, making all of them consistent, in particular the hovering and clicking effects.
 An instance of LinkCtrl class can be created by invoking the static method new() of the LinkCtrl class:
 
 `LinkCtrl.new(type, options)`
 
-Where _type_ is the type of input desired, and _options_ an object containing the requrired _ID_ and _Default_ properties, plus other optional parameters controlling the behaviour and appearance of the control.
+Where _type_ is the type of input desired provided as a string, and _options_ an object containing the required _ID_ and _Default_ properties, plus other optional parameters controlling the behaviour and appearance of the control. The list of controls currently supported is:
+Checkbox, Text, TextArea, Number, Select, Color, Radio and File (mind the capitalization).
 
 Event methods are also attached to the input, notably the onChange() method that triggers when the value of the control changes.
 
