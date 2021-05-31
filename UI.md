@@ -27,7 +27,7 @@ An instance of LinkCtrl class can be created by invoking the static method new()
 `LinkCtrl.new(type, options)`
 
 Where _type_ is the type of input desired provided as a string, and _options_ an object containing the required _ID_ and _Default_ properties, plus other optional parameters controlling the behaviour and appearance of the control. The list of controls currently supported is:
-Checkbox, Text, TextArea, Number, Select, Color, Radio and File (mind the capitalization).
+"Checkbox", "Text", "TextArea", "Number", "Select", "Color", "Radio" and "File" (mind the capitalization).
 
 Event methods are also attached to the input, notably the onChange() method that triggers when the value of the control changes.
 
