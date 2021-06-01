@@ -13,7 +13,7 @@ This package includes the classes necessary for file import, streaming and mappi
 - Pairing.js
 - Reporter.js
 
-##Input Parsing
+## Input Parsing
 
 **Introduction**
 In _PlateEditor_, files are streamed client side to ensure fast and secure data processing.
