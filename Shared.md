@@ -14,6 +14,7 @@ This package includes the classes necessary for file import, streaming and mappi
 - Reporter.js
 
 ##Input Parsing
+
 **Introduction**
 In _PlateEditor_, files are streamed client side to ensure fast and secure data processing.
 Parsing for txt/csv files are powered by the PapaParse library (https://www.papaparse.com/), while excel file parsing is done internally by the InputParser_XLS and InputParser.XLSX classes. A wrapper class InputParser_Papa is used to provide a consistent interface while parsing txt/csv files, which is basically the stream() method.
