@@ -2,6 +2,8 @@
 
 This wiki has been designed to give more information about the classes and API used in the source code of _PlateEditor_.
 It is a work-in-progress, thank you in advance for your patience!
+For help on the application, its usage and examples, the reader is invited to consult the Wiki available on the SourceForge repository, using the following link:
+[User-oriented Wiki on SourceForge](https://sourceforge.net/p/plateeditor/wiki/Home/)
 
 ## General overview
 
